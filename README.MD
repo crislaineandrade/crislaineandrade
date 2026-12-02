@@ -1,6 +1,6 @@
 # Hi, I'm Crislaine Andrade 👋
 
-I'm pursuing a bachelor's degree in Digital Economics and Business at Università Politecnica delle Marche in Italy. My current focus is data analysis. I use SQL and Python to explore datasets and build dashboards that make the findings easy to understand.
+I'm pursuing a bachelor's degree in Digital Economics and Business at Università Politecnica delle Marche. My current focus is data analysis. I use SQL and Python to explore datasets and build dashboards that make the findings easy to understand.
 
 Through TripleTen's Data Analyst Bootcamp, I've worked on projects involving data cleaning, exploratory data analysis, visualization, and A/B testing.
 
